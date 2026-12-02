@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Términos y condiciones",
   description:
     "Términos y condiciones de uso del sitio y de licenciamiento de los servicios de Startify.",
+  alternates: {
+    canonical: "/terminos-y-condiciones",
+  },
 };
 
 export default function TerminosPage() {

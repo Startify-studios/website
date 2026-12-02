@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Política de tratamiento de información",
   description:
     "Cómo Startify recolecta, usa y protege tus datos personales, y cómo puedes ejercer tus derechos como titular.",
+  alternates: {
+    canonical: "/politica-de-privacidad",
+  },
 };
 
 export default function PoliticaPage() {

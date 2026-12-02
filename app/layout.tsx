@@ -21,14 +21,29 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
+const SITE_URL = "https://www.startify.com.co";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://startify.co"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Startify — Convierte tu idea en una startup escalable",
     template: "%s | Startify",
   },
   description:
     "Venture Studio, plataforma SaaS y desarrollo de software a la medida para impulsar startups y negocios digitales.",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -47,7 +62,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_CO",
-    url: "https://startify.co",
+    url: SITE_URL,
     siteName: "Startify",
     title: "Startify — Convierte tu idea en una startup escalable",
     description: "Venture Studio, plataforma SaaS y desarrollo de software a la medida.",
@@ -68,10 +83,43 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Startify",
+      url: SITE_URL,
+      logo: `${SITE_URL}/brand/isotipo.png`,
+      email: "soporte@startify.com.co",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Medellín",
+        addressCountry: "CO",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Startify",
+      inLanguage: "es-CO",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${jakarta.variable} ${jetbrains.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
