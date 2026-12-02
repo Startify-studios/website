@@ -12,13 +12,14 @@ export const metadata: Metadata = {
 
 export default function TerminosPage() {
   return (
-    <LegalPage title="Términos y condiciones" updated="[FECHA DE ÚLTIMA ACTUALIZACIÓN]">
+    <LegalPage title="Términos y condiciones" updated="1 de diciembre de 2026">
       <section>
         <h2>1. Identificación del titular</h2>
         <p>
-          Este sitio y los servicios asociados son operados por [RAZÓN SOCIAL], identificada con NIT [NIT],
-          con domicilio en [DIRECCIÓN EN COLOMBIA], Medellín, Colombia (en adelante, “Startify”). Puedes
-          contactarnos en soporte@startify.com.co.
+          Este sitio y los servicios asociados son operados por Juan David Parra Cantor, identificado con
+          cédula de ciudadanía No. 1014737716, con domicilio en Medellín, Antioquia, Colombia, actuando
+          bajo el nombre comercial “Startify”. Puedes contactarnos en soporte@startify.com.co o por
+          WhatsApp al +57 320 709 6148.
         </p>
       </section>
 
@@ -101,9 +102,12 @@ export default function TerminosPage() {
       <section>
         <h2>8. Disponibilidad y responsabilidad</h2>
         <p>
-          Procuramos mantener el sitio y la plataforma disponibles, pero no garantizamos que funcionen sin
-          interrupciones. Las condiciones de nivel de servicio y los límites de responsabilidad aplicables
-          a cada contratación se detallan en el contrato correspondiente. [DEFINIR CON ASESORÍA LEGAL]
+          Procuramos mantener el sitio y los servicios disponibles, pero no garantizamos que operen sin
+          interrupciones ni respondemos por fallas atribuibles a terceros (proveedores de internet,
+          alojamiento o servicios de calendario y videollamada). Salvo dolo o culpa grave, el uso de este
+          sitio informativo y su agendador se presta tal como se ofrece; los acuerdos de nivel de servicio
+          (SLA) y los límites de responsabilidad aplicables a cada proyecto o suscripción SaaS se definen
+          por escrito en el contrato correspondiente.
         </p>
       </section>
 
@@ -119,9 +123,10 @@ export default function TerminosPage() {
       <section>
         <h2>10. Atención y supervisión</h2>
         <p>
-          Puedes presentar peticiones, quejas, reclamos y solicitudes a través de soporte@startify.com.co.
-          Las entidades de vigilancia y control, como la Superintendencia de Industria y Comercio, están
-          disponibles en <a href="https://www.sic.gov.co">www.sic.gov.co</a>.
+          Puedes presentar peticiones, quejas, reclamos y solicitudes a través de soporte@startify.com.co
+          o por WhatsApp al +57 320 709 6148. Las entidades de vigilancia y control, como la
+          Superintendencia de Industria y Comercio, están disponibles en{" "}
+          <a href="https://www.sic.gov.co">www.sic.gov.co</a>.
         </p>
       </section>
 
