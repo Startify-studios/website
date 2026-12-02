@@ -12,12 +12,14 @@ export const metadata: Metadata = {
 
 export default function PoliticaPage() {
   return (
-    <LegalPage title="Política de tratamiento de información" updated="[FECHA DE ÚLTIMA ACTUALIZACIÓN]">
+    <LegalPage title="Política de tratamiento de información" updated="1 de diciembre de 2026">
       <section>
         <h2>1. Responsable del tratamiento</h2>
         <p>
-          [RAZÓN SOCIAL], NIT [NIT], con domicilio en [DIRECCIÓN EN COLOMBIA], Medellín, Colombia, es la
-          responsable del tratamiento de tus datos personales. Contacto: soporte@startify.com.co.
+          Juan David Parra Cantor, identificado con cédula de ciudadanía No. 1014737716, con domicilio en
+          Medellín, Antioquia, Colombia, actuando bajo el nombre comercial “Startify”, es el responsable
+          del tratamiento de tus datos personales. Contacto: soporte@startify.com.co · WhatsApp +57 320
+          709 6148.
         </p>
       </section>
 
@@ -33,11 +35,10 @@ export default function PoliticaPage() {
       <section>
         <h2>3. Datos que recolectamos</h2>
         <ul>
-          <li>Datos de contacto que nos compartes (nombre, correo, teléfono, empresa).</li>
-          <li>Información sobre tu proyecto o idea cuando solicitas un diagnóstico.</li>
-          <li>Datos de navegación y uso del sitio, según las cookies que autorices.</li>
+          <li>Nombre y correo electrónico que compartes al agendar un diagnóstico o al contactarnos.</li>
+          <li>Información opcional sobre tu proyecto o idea cuando solicitas una sesión de diagnóstico.</li>
+          <li>Datos técnicos mínimos de conexión necesarios para la operación y seguridad del sitio.</li>
         </ul>
-        <p>[AJUSTAR SEGÚN LOS DATOS QUE EFECTIVAMENTE RECOLECTE EL SITIO]</p>
       </section>
 
       <section>
@@ -81,29 +82,40 @@ export default function PoliticaPage() {
       <section>
         <h2>7. Cómo ejercer tus derechos</h2>
         <p>
-          Escríbenos a soporte@startify.com.co indicando tu nombre, un medio de contacto y tu solicitud. Las
-          consultas se atienden en un máximo de diez (10) días hábiles y los reclamos en un máximo de
-          quince (15) días hábiles, contados desde su recibo, según lo previsto en la Ley 1581 de 2012.
+          Escríbenos a soporte@startify.com.co o por WhatsApp al +57 320 709 6148 indicando tu nombre, un
+          medio de contacto y tu solicitud. Las consultas se atienden en un máximo de diez (10) días
+          hábiles y los reclamos en un máximo de quince (15) días hábiles, contados desde su recibo, según
+          lo previsto en la Ley 1581 de 2012.
         </p>
       </section>
 
       <section>
-        <h2>8. Cookies</h2>
+        <h2>8. Cookies y almacenamiento local</h2>
         <p>
-          Usamos cookies esenciales para el funcionamiento del sitio. Las cookies analíticas y de
-          publicidad solo se activan si las aceptas, y puedes rechazarlas o configurarlas en cualquier
-          momento. [DEFINIR HERRAMIENTAS UTILIZADAS: ANALÍTICA, PÍXELES, ETC.]
+          Actualmente este sitio no utiliza cookies de analítica ni de publicidad de terceros. Únicamente
+          empleamos almacenamiento técnico local del navegador (<em>localStorage</em>) para recordar en tu
+          dispositivo la confirmación de una cita recién agendada. Si en el futuro incorporamos
+          herramientas de analítica o publicidad, solicitaremos tu autorización previa y expresa antes de
+          activarlas, conforme a la Ley 1581 de 2012.
         </p>
       </section>
 
       <section>
         <h2>9. Transmisión y transferencia de datos</h2>
         <p>
-          Podemos compartir datos con proveedores que nos prestan servicios (alojamiento, pagos,
-          comunicaciones), quienes los tratan siguiendo nuestras instrucciones y con medidas de
-          seguridad adecuadas. Si se realizan transferencias a otros países, se hará cumpliendo la
-          normatividad colombiana. [DETALLAR PROVEEDORES]
+          Para la operación del sitio y el agendamiento de diagnósticos utilizamos proveedores
+          tecnológicos ubicados en el exterior que tratan datos únicamente para prestar el servicio
+          solicitado y bajo medidas de seguridad adecuadas conforme a la normatividad colombiana:
         </p>
+        <ul>
+          <li>
+            <strong>Vercel Inc.</strong> (Estados Unidos): alojamiento e infraestructura del sitio web.
+          </li>
+          <li>
+            <strong>Google LLC</strong> (Estados Unidos): servicios de Google Calendar y Google Meet para
+            consultar disponibilidad, enviar invitaciones y realizar videollamadas de diagnóstico.
+          </li>
+        </ul>
       </section>
 
       <section>
